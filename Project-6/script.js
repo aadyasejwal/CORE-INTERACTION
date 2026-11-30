@@ -1,6 +1,6 @@
 
     var clock = document.querySelector('#clock');
-
+    var lastShakenHour = null;
 
     function tick() {
 
@@ -16,6 +16,14 @@
 
         clock.textContent = hh + ':' + mm + ':' + ss;
 
+        if (m === 0 && s === 0 && lastShakenHour !== h) {
+        lastShakenHour = h;
+        clock.classList.add('shake');
+
+        setTimeout(function() {
+            clock.classList.remove('shake');
+        }, 500);
+        }
 
         if (h < 6 ) {
             document.body.style.backgroundImage = "url('night1.jpg')";
@@ -52,6 +60,5 @@
         }
     }
 
-// STEP 4: Run tick once now, then again every 1000 milliseconds (1 second).
-    // tick();
-    setInterval(tick, 1000);
+        tick();
+        setInterval(tick, 1000);

@@ -6,4 +6,15 @@ body {
         align-items: center;
         font-family: Arial, sans-serif;
         font-size: 15vw;
+        overflow: hidden;
   }
+  
+  .shake {
+  animation: shake-animation 0.5s ease-in-out;
+}
+
+@keyframes shake-animation {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-2vw); }
+  40%, 80% { transform: translateX(2vw); }
+}
