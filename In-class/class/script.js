@@ -1,4 +1,4 @@
-var festivals= [
+var festival= [
     "New Year", 
     "Valentine's Day", 
     "Easter", 
@@ -8,3 +8,8 @@ var festivals= [
 ]
 
 var mainContemt= document.querySelector("main")
+function displayFestival(festival) {
+    mainContent.document.querySelector =festival + "is coming";
+   
+}
+var randomFestivalIndex=Mathfloor(Math.random) *festical.length;
