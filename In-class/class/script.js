@@ -13,3 +13,6 @@ function displayFestival(festival) {
    
 }
 var randomFestivalIndex=Math.floor(Math.random() * festival.length);
+var randomFestival = festival[randomFestivalIndex];
+
+displayName(randomFestival);
