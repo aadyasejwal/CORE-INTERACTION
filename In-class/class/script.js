@@ -12,4 +12,4 @@ function displayFestival(festival) {
     mainContent.document.querySelector =festival + "is coming";
    
 }
-var randomFestivalIndex=Mathfloor(Math.random) *festical.length;
+var randomFestivalIndex=Math.floor(Math.random() * festival.length);
