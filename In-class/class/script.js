@@ -7,9 +7,9 @@ var festival= [
     "Christmas"
 ]
 
-var mainContemt= document.querySelector("main")
+var mainContent= document.querySelector("main")
 function displayFestival(festival) {
-    mainContent.document.querySelector =festival + "is coming";
+    mainContent.textContent = festival + " is coming";
    
 }
 var randomFestivalIndex=Math.floor(Math.random() * festival.length);
