@@ -19,9 +19,14 @@ p {
     display: flex;
     justify-content: center;
     margin: auto;
+    width: 520px;
+    height: 230px;
+    background-color: bisque;
+
 }
 
 .white {
+    display: flex column; 
     width: 65px;
     height: 230px;
     background-color: bisque;
@@ -30,6 +35,7 @@ p {
 }
 
 .black {
+    display: flex column; 
     width: 42px;
     height: 145px;
     background-color: black;

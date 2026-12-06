@@ -46,6 +46,11 @@ document.getElementById("white7").addEventListener("click", function() {
     music7.play();
 });
 
+document.getElementById("white8").addEventListener("click", function() {
+    music1.currentTime = 0;
+    music1.play();
+});
+
 document.getElementById("black1").addEventListener("click", function() {
     music8.currentTime = 0;
     music8.play();
@@ -70,9 +75,6 @@ document.getElementById("black5").addEventListener("click", function() {
     music12.currentTime = 0;
     music12.play();
 });
-});
-
-
 
 document.addEventListener("keydown", function(event) {
 
