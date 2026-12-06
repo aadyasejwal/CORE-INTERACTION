@@ -5,6 +5,9 @@ body { background-color:black; font-family: didot;}
 .text-box1 img { flex:1; height:700px; width:100%; }
 .text-box2 img { flex:2; height:700px; width:100%; }
 .text-box3 img { flex:3; height:700px; width:100%; }
+.text-box5 img { flex:3; height:700px; width:100%; }
+.text-box6 img { flex:3; height:700px; width:100%; }
+.text-box7 img { flex:3; height:700px; width:100%; }
 
 
 @media(max-width:600px) {
@@ -13,4 +16,7 @@ body { background-color:black; font-family: didot;}
 .text-box1 img {flex:1; margin:0.5px 20px ;height:270px; width:450px; }
 .text-box2 img { flex:2; margin:0.5px 20px; height:270px; width:450px; }
 .text-box3 img { flex:3; margin:0.5px 20px; height:270px; width:450px; }
+.text-box5 img { flex:3; height:700px; width:100%; }
+.text-box6 img { flex:3; height:700px; width:100%; }
+.text-box7 img { flex:3; height:700px; width:100%; }
 }
