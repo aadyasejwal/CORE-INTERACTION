@@ -26,8 +26,7 @@ p {
     height: 230px;
     background-color: bisque;
     border: 1px solid black;
-    border-radius: 0 0 8px 8px;
-    color: black;
+    z-index: 1; 
 }
 
 .black {
@@ -36,11 +35,9 @@ p {
     background-color: black;
     color: bisque;
     border: none;
-    border-radius: 0 0 6px 6px;
     margin-left: -21px;
     margin-right: -21px;
     z-index: 2;
-   
 }
 
 .white:active {
