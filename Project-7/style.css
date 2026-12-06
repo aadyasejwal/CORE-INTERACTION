@@ -1,19 +1,19 @@
 body {
-    background-color: #f5efff;
-    font-family: Arial;
+    background-color: #182D09;
+    font-family: "Times New Roman", italic;
     text-align: center;
     padding: 60px;
 }
 
 h1 {
-    color: #594477;
+    color: bisque;
     letter-spacing: 4px;
 }
 
 p {
-    color: #77658c;
+    color: bisque;
     margin-bottom: 50px;
-}
+} 
 
 .piano {
     display: flex;
@@ -24,18 +24,18 @@ p {
 .white {
     width: 65px;
     height: 230px;
-    background-color: white;
-    border: 1px solid #999;
+    background-color: bisque;
+    border: 1px solid black;
     border-radius: 0 0 8px 8px;
     cursor: pointer;
-    color: #555;
+    color: black;
 }
 
 .black {
     width: 42px;
     height: 145px;
-    background-color: #292333;
-    color: white;
+    background-color: black;
+    color: bisque;
     border: none;
     border-radius: 0 0 6px 6px;
     margin-left: -21px;
@@ -45,9 +45,9 @@ p {
 }
 
 .white:active {
-    background-color: #c9b5ed;
+    background-color: black;
 }
 
 .black:active {
-    background-color: #9b7bc8;
+    background-color: black;
 }
